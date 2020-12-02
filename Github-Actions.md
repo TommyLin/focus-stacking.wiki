@@ -1,11 +1,14 @@
 # Current github actions
 
 ## Current running github actions
-1. [Quickstart for GitHub Actions](https://docs.github.com/en/free-pro-team@latest/actions/quickstart) using [github/super-linter](https://github.com/github/super-linter)
+1. [![GitHub Super-Linter](https://github.com/TommyLin/focus-stacking/workflows/Super-Linter/badge.svg)](https://github.com/marketplace/actions/super-linter)
+   [Quickstart for GitHub Actions](https://docs.github.com/en/free-pro-team@latest/actions/quickstart) using [github/super-linter](https://github.com/github/super-linter)
 
-1. [cppcheck-action](https://github.com/marketplace/actions/cppcheck-action)
+1. [![GitHub cppcheck-action](https://github.com/TommyLin/focus-stacking/workflows/cppcheck-action/badge.svg)](https://github.com/deep5050/cppcheck-action)
+   [cppcheck-action](https://github.com/marketplace/actions/cppcheck-action)
 
-1. Ubuntu / Python test environment (Copy from [nsdhw_20au hw5.yml](https://github.com/yungyuc/nsdhw_20au/blob/master/.github/workflows/hw5.yml))
+1. [![make pytest basic check](https://github.com/TommyLin/focus-stacking/workflows/make_pytest_check/badge.svg)](https://github.com/TommyLin/focus-stacking/actions?query=workflow%3Amake_pytest_check)
+   Ubuntu / Python test environment (Copy from [nsdhw_20au hw5.yml](https://github.com/yungyuc/nsdhw_20au/blob/master/.github/workflows/hw5.yml))
 
 ## How to setup "Ubuntu / Python test environment" on Github Actions
 1. Copy following files from [nsdhw_20au](https://github.com/yungyuc/nsdhw_20au) to your github repository
